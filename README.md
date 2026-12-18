@@ -1,1 +1,1 @@
-# Student_depression_LRegression
+# Student_depression_LinearRegression
